@@ -4,11 +4,6 @@
 
 <h3>Who Leads Now?<br>Token-Level Modality Arbitration for Chart-to-Code Generation</h3>
 
-<p>
-Qinghao Fu, Yarong Wang, Shunlei Ning, Yilin Wang, Shunwen Bai,<br>
-Xinda Wang, Jiaotuan Wang, Yinan Nie, and Wei Zhou
-</p>
-
 [![arXiv](https://img.shields.io/badge/arXiv-2608.15510-b31b1b.svg)](https://arxiv.org/abs/2608.15510)
 [![Code](https://img.shields.io/badge/Code-Coming%20Soon-orange.svg)](#-code-availability)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](./LICENSE)
@@ -48,9 +43,8 @@ MoCA is evaluated on **ChartMimic**, **Plot2Code**, and **ChartX**.
 If you find this work useful, please consider citing our paper:
 
 ```bibtex
-@misc{fu2026wholeadsnow,
+@misc{moca2026wholeadsnow,
   title         = {Who Leads Now? Token-Level Modality Arbitration for Chart-to-Code Generation},
-  author        = {Qinghao Fu and Yarong Wang and Shunlei Ning and Yilin Wang and Shunwen Bai and Xinda Wang and Jiaotuan Wang and Yinan Nie and Wei Zhou},
   year          = {2026},
   eprint        = {2608.15510},
   archivePrefix = {arXiv},
